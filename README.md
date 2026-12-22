@@ -210,3 +210,18 @@ Golden-set results (120 frozen pairs, macro by family): NDCG@5/@10 1.000,
 Precision@5/@10 1.000 vs keyword baseline NDCG@10 0.970, Precision@10 0.900.
 Design, failure analysis and sample pairs: `docs/hybrid_matching.md`.
 Evaluate: `python src/hybrid_match.py`. Tests: `python tests/test_hybrid_match.py` (24).
+
+## Module 3 Task 3 — FastAPI Matching API
+
+`src/api.py` exposes the hybrid matcher as a production-shaped service:
+`POST /api/v1/match` (Pydantic v2 schemas, `extra="forbid"` so proxy fields
+like name/education/location are rejected; >100 total skills or >50 KB body
+→ 422 before scoring) returning score, matched/missing skills, breakdown
+summing to the score, `model_version: hybrid-v1.0`, `request_id` (echoes
+`X-Request-ID`) and `latency_ms`; `GET /healthz` for liveness/model
+metadata. Taxonomy resources load once via the lifespan handler (lazy
+fallback for serverless). The router is also mounted in `app/main.py`, so
+the live Vercel app serves both endpoints. Run: `uvicorn src.api:app
+--reload`, Swagger UI at `/docs`. Curl examples, limits table and error
+format: `docs/fastapi_match_api.md`. Tests: `python tests/test_api.py`
+(21 TestClient tests: valid/invalid/oversized, load-once, determinism).

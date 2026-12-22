@@ -19,12 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 TAXONOMY_PATH = ROOT / "skills_taxonomy.json"
 
 
-def _load_taxonomy() -> dict[str, list[str]]:
+def _load_taxonomy() -> tuple[str, dict[str, list[str]]]:
     data = json.loads(TAXONOMY_PATH.read_text(encoding="utf-8"))
-    return data["canonical_skills"]
+    return data.get("version", "skills-v1"), data["canonical_skills"]
 
 
-TAXONOMY: dict[str, list[str]] = _load_taxonomy()
+TAXONOMY_VERSION, TAXONOMY = _load_taxonomy()
 
 
 def _clean_key(text: str) -> str:

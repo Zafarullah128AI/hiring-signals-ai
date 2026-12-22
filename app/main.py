@@ -9,13 +9,19 @@ from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
+from src.api import BodySizeLimitMiddleware, lifespan as matcher_lifespan
+from src.api import router as matcher_router
 from src.fairness import fairness_audit
 from src.features_sql import build_db, candidate_rows, feature_summary, job_rows
 from src.guardrails import check_text
 from src.matching import rank_jobs
 
 app = FastAPI(title="Hiring Signals AI",
-              description="Explainable hybrid candidate-job matching (Placement.pk Applied AI & ML internship showcase)")
+              description="Explainable hybrid candidate-job matching (Placement.pk Applied AI & ML internship showcase)",
+              lifespan=matcher_lifespan)
+# Module 3 Task 3: POST /api/v1/match + GET /healthz on the live app too.
+app.add_middleware(BodySizeLimitMiddleware)
+app.include_router(matcher_router)
 STATIC = Path(__file__).parent / "static"
 _con = build_db()
 CANDIDATES, JOBS = candidate_rows(_con), job_rows(_con)
