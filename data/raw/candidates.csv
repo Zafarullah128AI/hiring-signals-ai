@@ -1,0 +1,31 @@
+id,name,skills,years_experience,education,location
+1,Tara Tanaka,"Python,Pandas,JavaScript,Git,Deep Learning",2,BS,London
+2,Oliver Osei,"Machine Learning,REST APIs,Data Analysis",5,MS,Nawabshah
+3,Kofi Khan,"SQL,React,Cloud Computing,Data Analysis,REST APIs",1,PhD,Dubai
+4,Anders Ali,"Testing,scikit-learn,Machine Learning,SQL,NLP",4,BS,Remote
+5,Waleed Weber,"REST APIs,Deep Learning,React",10,MS,Islamabad
+6,Gabriel Garcia,"Docker,scikit-learn,Deep Learning,Machine Learning,Pandas",8,PhD,Remote
+7,Fatima Fischer,"React,REST APIs,Deep Learning,NLP",10,MS,Karachi
+8,Mateo Mensah,"SQL,Git,REST APIs,Deep Learning",1,BS,Nawabshah
+9,Lena Lopez,"scikit-learn,Excel,REST APIs,React,FastAPI",4,BS,Remote
+10,Priya Patel,"Testing,JavaScript,REST APIs,Docker,NLP",2,PhD,Toronto
+11,Julia Johnson,"SQL,Data Analysis,FastAPI",10,BS,Berlin
+12,Zainab Zhang,"REST APIs,Communication,React",8,MS,Singapore
+13,Dalia Demir,"Data Analysis,Cloud Computing,Deep Learning",10,MS,Lahore
+14,Vera Vargas,"JavaScript,Pandas,React,Python,Deep Learning",8,BS,Singapore
+15,Quinn Qureshi,"Statistics,Data Visualization,scikit-learn",2,MS,Islamabad
+16,Beatriz Berg,"Communication,Git,Excel",0,BS,London
+17,Bilal Brown,"NLP,SQL,Communication,Machine Learning,Data Visualization",7,BS,Singapore
+18,Nadia Novak,"FastAPI,Excel,Cloud Computing,Pandas",4,PhD,Nawabshah
+19,Stefan Smith,"scikit-learn,Cloud Computing,Communication,Statistics,REST APIs,Git",10,MS,Toronto
+20,Chen Costa,"Data Analysis,NLP,Testing,Machine Learning,Git,Python",9,PhD,Remote
+21,Rosa Rossi,"Python,Machine Learning,SQL,NLP",1,BS,London
+22,Carlos Costa,"Data Visualization,NLP,Deep Learning",10,MS,Remote
+23,Emeka Evans,"Testing,Communication,Excel,NLP",7,MS,Remote
+24,Yusuf Yilmaz,"Data Analysis,JavaScript,Docker",6,MS,Toronto
+25,Hana Haddad,"Data Analysis,SQL,REST APIs",5,BS,Remote
+26,Ibrahim Ivanov,"scikit-learn,Cloud Computing,React,FastAPI",6,BS,Dubai
+27,Ximena Xu,"NLP,Machine Learning,React,Data Analysis,SQL,Git",8,BS,Lahore
+28,Ayesha Ahmed,"Pandas,JavaScript,Excel,Cloud Computing",3,MS,Karachi
+29,Dana Dubois,"REST APIs,Python,Communication,Deep Learning",7,MS,Berlin
+30,Umar Uddin,"FastAPI,scikit-learn,Statistics,Testing,SQL,Cloud Computing",8,BS,London

@@ -1,0 +1,11 @@
+id,title,required_skills,seniority,location
+1,Machine Learning Intern,"SQL,Testing,Excel",Junior,Karachi
+2,Data Analyst,"Machine Learning,Pandas,Communication,Cloud Computing,NLP",Senior,Lahore
+3,Python Developer,"NLP,Testing,SQL,Machine Learning,JavaScript",Mid,Dubai
+4,AI Engineer,"Git,NLP,Deep Learning",Senior,Islamabad
+5,Backend Developer,"Statistics,React,Git,Machine Learning,Python",Senior,Nawabshah
+6,Data Scientist,"Data Analysis,Machine Learning,Cloud Computing,scikit-learn,Deep Learning",Junior,London
+7,NLP Engineer,"NLP,Docker,Statistics",Junior,Toronto
+8,Full Stack Developer,"Statistics,Data Visualization,Python,Communication,Data Analysis",Junior,Dubai
+9,ML Engineer,"Data Analysis,Cloud Computing,FastAPI",Mid,Dubai
+10,Research Assistant,"scikit-learn,Git,Communication,Deep Learning,Excel",Mid,Karachi

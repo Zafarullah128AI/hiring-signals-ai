@@ -1,0 +1,147 @@
+# hiring-signals-ai
+
+A small Python ML project for exploring candidate–job matching signals:
+given fictional candidate profiles and job listings, later weeks build a
+matching pipeline (skill overlap, ranking, and evaluation) on top of this
+sample data.
+
+This repo was set up as Week 1 of the Placement.pk Applied AI & Machine
+Learning virtual internship (ML Systems & Data Foundations).
+
+## Project structure
+
+```
+hiring-signals-ai/
+├── src/
+│   └── generate_data.py   # deterministic sample-data generator
+├── data/
+│   ├── raw/               # generated candidates.csv and jobs.csv
+│   └── processed/         # cleaned / feature-engineered outputs (later)
+├── notebooks/             # exploration notebooks
+├── tests/
+│   └── test_generate_data.py
+├── requirements.txt
+└── README.md
+```
+
+## How to run
+
+Requires Python 3.11+.
+
+```bash
+# 1. (Optional) create and activate a virtual environment
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Generate the sample data
+python src/generate_data.py
+
+# 4. Run the tests
+python tests/test_generate_data.py
+# or, if pytest is installed:
+python -m pytest tests/
+```
+
+## Sample data
+
+`src/generate_data.py` writes two CSV files into `data/raw/`:
+
+### `data/raw/candidates.csv` (30 rows)
+
+| Column             | Description                                             |
+|--------------------|---------------------------------------------------------|
+| `id`               | Candidate ID (1–30)                                     |
+| `name`             | Fictional candidate name                                |
+| `skills`           | 3–6 comma-separated skills (quoted CSV field)           |
+| `years_experience` | Whole years of experience, 0–10                         |
+| `education`        | One of `BS`, `MS`, `PhD`                                |
+| `location`         | Candidate location                                      |
+
+### `data/raw/jobs.csv` (10 rows)
+
+| Column            | Description                                              |
+|-------------------|----------------------------------------------------------|
+| `id`              | Job ID (1–10)                                            |
+| `title`           | Job title                                                |
+| `required_skills` | 3–5 comma-separated required skills (quoted CSV field)   |
+| `seniority`       | One of `Intern`, `Junior`, `Mid`, `Senior`                |
+| `location`        | Job location                                             |
+
+All names are fictional and generated from fixed lists — no real people,
+companies, or personal data are included.
+
+## Reproducibility
+
+The generator uses a fixed random **seed of 42**
+(`random.Random(42)` in `src/generate_data.py`), so every run produces
+byte-identical `candidates.csv` and `jobs.csv` files. This was verified by
+running the generator twice and comparing SHA-256 hashes of both files.
+
+## AI-assisted development
+
+I designed and built this project myself, using an AI assistant for
+guidance on structure, debugging, and documentation — all code was
+reviewed and tested by me before submission.
+
+## Showcase app — Hiring Signals AI
+
+A FastAPI web app built on the Week-1 data, demonstrating the full
+Placement.pk Applied AI & ML internship topic stack:
+
+| Internship topic | Where it is used |
+|---|---|
+| Python 3.11+ & FastAPI | `app/main.py` — REST API + web UI |
+| scikit-learn & hybrid ranking | `src/matching.py` — TF-IDF cosine + skill coverage + experience/education/location, weighted |
+| SQL feature engineering | `src/features_sql.py` — SQLite views, CASE ordinal encodings, aggregates (`/api/features/sql`) |
+| Semantic search & embeddings | TF-IDF semantic vectors (sparse, honestly labelled — not neural embeddings) in `src/matching.py` |
+| Explainable AI | Per-match score breakdown + human-readable reasons for every result |
+| Fairness audits | `src/fairness.py` — group mean/selection rates by location & education, four-fifths disparity ratio |
+| LLM guardrails & prompt safety | `src/guardrails.py` — prompt-injection blocking, PII redaction before any LLM call |
+
+![Hiring Signals AI screenshot](screenshot.png)
+
+### Run the app
+
+```bash
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+# open http://127.0.0.1:8000
+```
+
+API: `POST /api/match`, `GET /api/jobs`, `GET /api/candidates`,
+`GET /api/fairness?job_id=4`, `GET /api/features/sql`,
+`POST /api/guardrail/check`.
+
+Tests: `python tests/test_showcase.py` (matching, explainability, SQL
+features, fairness, guardrails) and `python tests/test_generate_data.py`.
+
+## Advanced upgrade — live APIs + AI assist
+
+Tabbed UI: **Match · Live Jobs · Fairness · Guardrails · Assistant · Insights**,
+with score charts, animations and loading states.
+
+Free no-key APIs integrated live (verified working 2026-12-22), each labelled
+**LIVE** or **FALLBACK SAMPLE** honestly if unreachable:
+
+| API | Used for |
+|---|---|
+| Remotive, Arbeitnow, RemoteOK | Real remote job listings (aggregated, deduplicated) |
+| Open-Meteo | Live weather (Shaheed Benazirabad) |
+| GitHub REST API | Public repo stats (stars/forks/language) |
+| Hacker News Algolia | Live AI/tech news |
+| open.er-api.com | USD → PKR/EUR/GBP rates |
+| Free Dictionary API | Word definitions |
+
+REST Countries and frankfurter were tested and rejected (deprecated / 404).
+
+**AI assist panel** (`POST /api/assistant`): guardrails-filtered chat answering
+career/matching questions from live dataset context. Default mode is honestly
+labelled `rule-based`; if a `GEMINI_API_KEY` environment variable is set on the
+server it switches to Gemini answers. No key is embedded in code or sent to
+the browser.
+
+New endpoints: `/api/live/jobs`, `/api/live/insights`, `/api/live/define`,
+`/api/assistant`. Tests: `python tests/test_advanced.py` (network mocked).
