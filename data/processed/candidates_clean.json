@@ -1,0 +1,398 @@
+[
+  {
+    "id": 1,
+    "name": "Tara Tanaka",
+    "skills": [
+      "Python",
+      "Pandas",
+      "JavaScript",
+      "Git",
+      "Deep Learning"
+    ],
+    "years_experience": 2,
+    "education": "BS",
+    "location": "London"
+  },
+  {
+    "id": 2,
+    "name": "Oliver Osei",
+    "skills": [
+      "Machine Learning",
+      "REST APIs",
+      "Data Analysis"
+    ],
+    "years_experience": 5,
+    "education": "MS",
+    "location": "Nawabshah"
+  },
+  {
+    "id": 3,
+    "name": "Kofi Khan",
+    "skills": [
+      "SQL",
+      "React",
+      "Cloud Computing",
+      "Data Analysis",
+      "REST APIs"
+    ],
+    "years_experience": 1,
+    "education": "PhD",
+    "location": "Dubai"
+  },
+  {
+    "id": 4,
+    "name": "Anders Ali",
+    "skills": [
+      "Testing",
+      "scikit-learn",
+      "Machine Learning",
+      "SQL",
+      "Natural Language Processing"
+    ],
+    "years_experience": 4,
+    "education": "BS",
+    "location": "Remote"
+  },
+  {
+    "id": 5,
+    "name": "Waleed Weber",
+    "skills": [
+      "REST APIs",
+      "Deep Learning",
+      "React"
+    ],
+    "years_experience": 10,
+    "education": "MS",
+    "location": "Islamabad"
+  },
+  {
+    "id": 6,
+    "name": "Gabriel Garcia",
+    "skills": [
+      "Docker",
+      "scikit-learn",
+      "Deep Learning",
+      "Machine Learning",
+      "Pandas"
+    ],
+    "years_experience": 8,
+    "education": "PhD",
+    "location": "Remote"
+  },
+  {
+    "id": 7,
+    "name": "Fatima Fischer",
+    "skills": [
+      "React",
+      "REST APIs",
+      "Deep Learning",
+      "Natural Language Processing"
+    ],
+    "years_experience": 10,
+    "education": "MS",
+    "location": "Karachi"
+  },
+  {
+    "id": 8,
+    "name": "Mateo Mensah",
+    "skills": [
+      "SQL",
+      "Git",
+      "REST APIs",
+      "Deep Learning"
+    ],
+    "years_experience": 1,
+    "education": "BS",
+    "location": "Nawabshah"
+  },
+  {
+    "id": 9,
+    "name": "Lena Lopez",
+    "skills": [
+      "scikit-learn",
+      "Excel",
+      "REST APIs",
+      "React",
+      "FastAPI"
+    ],
+    "years_experience": 4,
+    "education": "BS",
+    "location": "Remote"
+  },
+  {
+    "id": 10,
+    "name": "Priya Patel",
+    "skills": [
+      "Testing",
+      "JavaScript",
+      "REST APIs",
+      "Docker",
+      "Natural Language Processing"
+    ],
+    "years_experience": 2,
+    "education": "PhD",
+    "location": "Toronto"
+  },
+  {
+    "id": 11,
+    "name": "Julia Johnson",
+    "skills": [
+      "SQL",
+      "Data Analysis",
+      "FastAPI"
+    ],
+    "years_experience": 10,
+    "education": "BS",
+    "location": "Berlin"
+  },
+  {
+    "id": 12,
+    "name": "Zainab Zhang",
+    "skills": [
+      "REST APIs",
+      "Communication",
+      "React"
+    ],
+    "years_experience": 8,
+    "education": "MS",
+    "location": "Singapore"
+  },
+  {
+    "id": 13,
+    "name": "Dalia Demir",
+    "skills": [
+      "Data Analysis",
+      "Cloud Computing",
+      "Deep Learning"
+    ],
+    "years_experience": 10,
+    "education": "MS",
+    "location": "Lahore"
+  },
+  {
+    "id": 14,
+    "name": "Vera Vargas",
+    "skills": [
+      "JavaScript",
+      "Pandas",
+      "React",
+      "Python",
+      "Deep Learning"
+    ],
+    "years_experience": 8,
+    "education": "BS",
+    "location": "Singapore"
+  },
+  {
+    "id": 15,
+    "name": "Quinn Qureshi",
+    "skills": [
+      "Statistics",
+      "Data Visualization",
+      "scikit-learn"
+    ],
+    "years_experience": 2,
+    "education": "MS",
+    "location": "Islamabad"
+  },
+  {
+    "id": 16,
+    "name": "Beatriz Berg",
+    "skills": [
+      "Communication",
+      "Git",
+      "Excel"
+    ],
+    "years_experience": 0,
+    "education": "BS",
+    "location": "London"
+  },
+  {
+    "id": 17,
+    "name": "Bilal Brown",
+    "skills": [
+      "Natural Language Processing",
+      "SQL",
+      "Communication",
+      "Machine Learning",
+      "Data Visualization"
+    ],
+    "years_experience": 7,
+    "education": "BS",
+    "location": "Singapore"
+  },
+  {
+    "id": 18,
+    "name": "Nadia Novak",
+    "skills": [
+      "FastAPI",
+      "Excel",
+      "Cloud Computing",
+      "Pandas"
+    ],
+    "years_experience": 4,
+    "education": "PhD",
+    "location": "Nawabshah"
+  },
+  {
+    "id": 19,
+    "name": "Stefan Smith",
+    "skills": [
+      "scikit-learn",
+      "Cloud Computing",
+      "Communication",
+      "Statistics",
+      "REST APIs",
+      "Git"
+    ],
+    "years_experience": 10,
+    "education": "MS",
+    "location": "Toronto"
+  },
+  {
+    "id": 20,
+    "name": "Chen Costa",
+    "skills": [
+      "Data Analysis",
+      "Natural Language Processing",
+      "Testing",
+      "Machine Learning",
+      "Git",
+      "Python"
+    ],
+    "years_experience": 9,
+    "education": "PhD",
+    "location": "Remote"
+  },
+  {
+    "id": 21,
+    "name": "Rosa Rossi",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "SQL",
+      "Natural Language Processing"
+    ],
+    "years_experience": 1,
+    "education": "BS",
+    "location": "London"
+  },
+  {
+    "id": 22,
+    "name": "Carlos Costa",
+    "skills": [
+      "Data Visualization",
+      "Natural Language Processing",
+      "Deep Learning"
+    ],
+    "years_experience": 10,
+    "education": "MS",
+    "location": "Remote"
+  },
+  {
+    "id": 23,
+    "name": "Emeka Evans",
+    "skills": [
+      "Testing",
+      "Communication",
+      "Excel",
+      "Natural Language Processing"
+    ],
+    "years_experience": 7,
+    "education": "MS",
+    "location": "Remote"
+  },
+  {
+    "id": 24,
+    "name": "Yusuf Yilmaz",
+    "skills": [
+      "Data Analysis",
+      "JavaScript",
+      "Docker"
+    ],
+    "years_experience": 6,
+    "education": "MS",
+    "location": "Toronto"
+  },
+  {
+    "id": 25,
+    "name": "Hana Haddad",
+    "skills": [
+      "Data Analysis",
+      "SQL",
+      "REST APIs"
+    ],
+    "years_experience": 5,
+    "education": "BS",
+    "location": "Remote"
+  },
+  {
+    "id": 26,
+    "name": "Ibrahim Ivanov",
+    "skills": [
+      "scikit-learn",
+      "Cloud Computing",
+      "React",
+      "FastAPI"
+    ],
+    "years_experience": 6,
+    "education": "BS",
+    "location": "Dubai"
+  },
+  {
+    "id": 27,
+    "name": "Ximena Xu",
+    "skills": [
+      "Natural Language Processing",
+      "Machine Learning",
+      "React",
+      "Data Analysis",
+      "SQL",
+      "Git"
+    ],
+    "years_experience": 8,
+    "education": "BS",
+    "location": "Lahore"
+  },
+  {
+    "id": 28,
+    "name": "Ayesha Ahmed",
+    "skills": [
+      "Pandas",
+      "JavaScript",
+      "Excel",
+      "Cloud Computing"
+    ],
+    "years_experience": 3,
+    "education": "MS",
+    "location": "Karachi"
+  },
+  {
+    "id": 29,
+    "name": "Dana Dubois",
+    "skills": [
+      "REST APIs",
+      "Python",
+      "Communication",
+      "Deep Learning"
+    ],
+    "years_experience": 7,
+    "education": "MS",
+    "location": "Berlin"
+  },
+  {
+    "id": 30,
+    "name": "Umar Uddin",
+    "skills": [
+      "FastAPI",
+      "scikit-learn",
+      "Statistics",
+      "Testing",
+      "SQL",
+      "Cloud Computing"
+    ],
+    "years_experience": 8,
+    "education": "BS",
+    "location": "London"
+  }
+]

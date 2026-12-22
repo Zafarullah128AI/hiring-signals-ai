@@ -1,0 +1,201 @@
+{
+  "version": "skills-v1.1.0",
+  "canonical_skills": {
+    "Python": [
+      "py",
+      "python3"
+    ],
+    "JavaScript": [
+      "js",
+      "java script",
+      "ecmascript",
+      "es6"
+    ],
+    "TypeScript": [
+      "ts"
+    ],
+    "Java": [],
+    "C++": [
+      "cpp",
+      "c plus plus"
+    ],
+    "C#": [
+      "csharp",
+      "c sharp"
+    ],
+    ".NET": [
+      "dotnet",
+      "dot net"
+    ],
+    "Go": [
+      "golang"
+    ],
+    "Rust": [],
+    "SQL": [
+      "structured query language"
+    ],
+    "PostgreSQL": [
+      "postgres",
+      "psql"
+    ],
+    "MySQL": [],
+    "MongoDB": [
+      "mongo"
+    ],
+    "Redis": [],
+    "FastAPI": [
+      "fast-api",
+      "fast api"
+    ],
+    "Django": [],
+    "Flask": [],
+    "React": [
+      "reactjs",
+      "react.js"
+    ],
+    "Node.js": [
+      "node",
+      "nodejs"
+    ],
+    "HTML": [
+      "html5"
+    ],
+    "CSS": [
+      "css3"
+    ],
+    "REST APIs": [
+      "rest",
+      "restful apis",
+      "rest api",
+      "restful"
+    ],
+    "GraphQL": [],
+    "Docker": [],
+    "Kubernetes": [
+      "k8s"
+    ],
+    "Git": [
+      "git vcs"
+    ],
+    "GitHub": [],
+    "Linux": [],
+    "Amazon Web Services": [
+      "aws"
+    ],
+    "Google Cloud Platform": [
+      "gcp",
+      "google cloud"
+    ],
+    "Microsoft Azure": [
+      "azure"
+    ],
+    "Machine Learning": [
+      "ml",
+      "machine-learning"
+    ],
+    "Deep Learning": [
+      "dl"
+    ],
+    "Natural Language Processing": [
+      "nlp"
+    ],
+    "Computer Vision": [
+      "cv"
+    ],
+    "scikit-learn": [
+      "sklearn",
+      "scikit learn"
+    ],
+    "TensorFlow": [
+      "tf"
+    ],
+    "PyTorch": [
+      "torch"
+    ],
+    "Pandas": [],
+    "NumPy": [
+      "numpy"
+    ],
+    "Data Analysis": [
+      "data analytics"
+    ],
+    "Data Visualization": [
+      "data viz",
+      "dataviz"
+    ],
+    "Statistics": [
+      "stats"
+    ],
+    "Excel": [
+      "ms excel",
+      "microsoft excel"
+    ],
+    "Communication": [],
+    "Testing": [
+      "qa testing",
+      "software testing"
+    ],
+    "Cloud Computing": [
+      "cloud"
+    ],
+    "LLM Agents": [
+      "ai agents",
+      "llm agent",
+      "agentic ai"
+    ],
+    "Prompt Engineering": [
+      "prompting"
+    ],
+    "Embeddings": [
+      "vector embeddings",
+      "semantic embeddings"
+    ],
+    "Vector Search": [
+      "semantic search"
+    ],
+    "MLOps": [
+      "ml ops"
+    ],
+    "CI/CD": [
+      "cicd",
+      "ci cd"
+    ],
+    "Agile": [
+      "scrum"
+    ],
+    "Tableau": [],
+    "Power BI": [
+      "powerbi"
+    ],
+    "Spark": [
+      "apache spark"
+    ],
+    "Kafka": [
+      "apache kafka"
+    ],
+    "Airflow": [
+      "apache airflow"
+    ],
+    "dbt": [],
+    "R": [],
+    "Scala": [],
+    "PHP": [],
+    "Laravel": [],
+    "Vue.js": [
+      "vue",
+      "vuejs"
+    ],
+    "Angular": [
+      "angularjs"
+    ],
+    "Tailwind CSS": [
+      "tailwind"
+    ],
+    "Figma": [],
+    "Cypress": [],
+    "Selenium": [],
+    "Pytest": [
+      "pytest testing"
+    ]
+  }
+}

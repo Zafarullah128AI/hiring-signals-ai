@@ -31,3 +31,4 @@ Thumbs.db
 
 # Environment / secrets
 .env
+!data/processed/candidates_clean.json

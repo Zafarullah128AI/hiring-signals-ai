@@ -145,3 +145,43 @@ the browser.
 
 New endpoints: `/api/live/jobs`, `/api/live/insights`, `/api/live/define`,
 `/api/assistant`. Tests: `python tests/test_advanced.py` (network mocked).
+
+## Module 2 Task 2 — Resume Parser & Skill Cleaner
+
+Canonical skill taxonomy (`skills_taxonomy.json`, version `skills-v1.1.0`,
+**71 canonical skills** with aliases) applied at ingestion time in
+`src/normalize.py`, so matching always compares canonical forms:
+`JS → JavaScript`, `ML → Machine Learning`, `sklearn → scikit-learn`,
+`AWS → Amazon Web Services`, `postgres → PostgreSQL`.
+
+### Design decisions
+
+| Problem | Solution |
+|---|---|
+| Alias mess (`py`, `python3`, `Python`) | Alias table lookup after lowercase/trim/collapse; unknown skills kept as provisional canonical, never dropped |
+| False positives (`Go` in `Google`/`good`) | Token-boundary regex with lookarounds; symbol skills `C++`, `C#`, `.NET` (incl. `ASP.NET`) still match |
+| Messy inputs (`None`, numbers, nested lists/dicts) | `normalize_skills()` flattens recursively, skips invalid leaves, dedupes preserving first-seen order |
+| Resume fields | Regex extraction for name (label or first-line, with non-name blocklist), email, years of experience (`5 years`, `10+ yrs`, `Experience: 4 years`) |
+| Reproducibility | Deterministic output; cleaned dataset regenerated identically from raw CSV |
+
+### Example
+
+```python
+from src.normalize import normalize_skills, parse_resume_text
+
+normalize_skills(["JS", ["py", "ML"], None, 42, "sql, docker"])
+# ['JavaScript', 'Python', 'Machine Learning', 'SQL', 'Docker']
+
+parse_resume_text(
+    "Ayesha Ahmed\nayesha@example.com\n5 years of experience\n"
+    "Skills: py, JS, sklearn, Go, C++, .NET, Google Analytics, good teamwork")
+# {'name': 'Ayesha Ahmed', 'email': 'ayesha@example.com',
+#  'years_experience': 5,
+#  'skills': ['Python', 'JavaScript', 'scikit-learn', 'Go', 'C++', '.NET']}
+# Note: "Google"/"good" do NOT produce a false "Go" skill.
+```
+
+Cleaned output: `data/processed/candidates_clean.json` (30 candidates,
+canonical skills). Regenerate with `python src/normalize.py`.
+Tests: `python tests/test_normalize.py` (28 tests) or
+`python -m pytest tests/test_normalize.py`.
