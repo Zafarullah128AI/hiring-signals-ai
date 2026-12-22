@@ -198,3 +198,15 @@ second-pass agreement target, NDCG@5/10 + Precision@K + PR-AUC metrics, and
 SHA-256 governance / anti-leakage rules: `docs/golden_evaluation_set.md`.
 Regenerate deterministically (seed 42): `python src/generate_golden_set.py`.
 Tests: `python tests/test_golden_set.py` (14 tests).
+
+## Module 3 Task 1 — Hybrid Matching
+
+`src/hybrid_match.py`: `match(parsed_resume, job)` → 0–100 explainable score
+= 0.50 keyword coverage (canonical + adjacency partial credit, e.g.
+FastAPI~Flask) + 0.30 sparse TF-IDF semantic cosine (normalized, taxonomy
+IDF) + 0.20 seniority band fit, with non-compensatory caps (all mandatory
+missing → 29; one missing → 49; fresh-vs-Senior → 59; no Java↔Python credit).
+Golden-set results (120 frozen pairs, macro by family): NDCG@5/@10 1.000,
+Precision@5/@10 1.000 vs keyword baseline NDCG@10 0.970, Precision@10 0.900.
+Design, failure analysis and sample pairs: `docs/hybrid_matching.md`.
+Evaluate: `python src/hybrid_match.py`. Tests: `python tests/test_hybrid_match.py` (24).
