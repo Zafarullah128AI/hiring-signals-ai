@@ -1,0 +1,6491 @@
+{
+  "version": "golden-v1.0.0",
+  "taxonomy_version": "skills-v1.1.0",
+  "seed": 42,
+  "synthetic": true,
+  "label_scale": {
+    "0": "irrelevant",
+    "1": "weak",
+    "2": "good",
+    "3": "excellent"
+  },
+  "role_families": [
+    "AI/ML Engineer",
+    "Backend Python Developer",
+    "Frontend React Developer",
+    "Data Analyst"
+  ],
+  "pair_count": 120,
+  "pairs": [
+    {
+      "pair_id": "GS-AI-01",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-001",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Deep Learning",
+          "Natural Language Processing",
+          "TensorFlow"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-01",
+        "title": "AI/ML Engineer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (Python, Machine Learning, scikit-learn, Pandas, NumPy); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-AI-02",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-002",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Deep Learning",
+          "Natural Language Processing",
+          "TensorFlow"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-02",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (Python, Machine Learning, scikit-learn, Pandas, NumPy); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-AI-03",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-003",
+        "skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "years_experience": 4,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-03",
+        "title": "NLP Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_required": [
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SP: sparse profile capped at 2 (insufficient evidence for 3)",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (Python, Machine Learning); mandatory met; 4 yrs vs Mid band 2-5. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-AI-04",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-004",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Deep Learning",
+          "Natural Language Processing",
+          "TensorFlow"
+        ],
+        "years_experience": 6,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-AI-04",
+        "title": "GenAI Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 5/5 required (Python, Machine Learning, scikit-learn, Pandas, NumPy); mandatory met; 6 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-AI-05",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-005",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Deep Learning",
+          "Natural Language Processing",
+          "TensorFlow"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-05",
+        "title": "AI/ML Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (Python, Machine Learning, scikit-learn, Pandas, NumPy); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-AI-06",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-006",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Deep Learning",
+          "Natural Language Processing",
+          "TensorFlow"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-06",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (Python, Machine Learning, scikit-learn, Pandas, NumPy); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-AI-07",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-007",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Deep Learning",
+          "Natural Language Processing",
+          "TensorFlow"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-07",
+        "title": "NLP Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (Python, Machine Learning, scikit-learn, Pandas, NumPy); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-AI-08",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-008",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Deep Learning",
+          "Natural Language Processing",
+          "TensorFlow"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-AI-08",
+        "title": "GenAI Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (Python, Machine Learning, scikit-learn, Pandas, NumPy); mandatory met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-AI-09",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-009",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "Deep Learning",
+          "Data Analysis"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-09",
+        "title": "AI/ML Engineer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "missing_required": [
+        "NumPy"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (Python, Machine Learning, scikit-learn, Pandas); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-AI-10",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-010",
+        "skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-10",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_required": [
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (Python, Machine Learning); mandatory met; 2 yrs vs Junior band 0-2. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-AI-11",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-011",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "Deep Learning",
+          "Data Analysis"
+        ],
+        "years_experience": 5,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-11",
+        "title": "NLP Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "missing_required": [
+        "NumPy"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (Python, Machine Learning, scikit-learn, Pandas); mandatory met; 5 yrs vs Mid band 2-5."
+    },
+    {
+      "pair_id": "GS-AI-12",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-012",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "Deep Learning",
+          "Data Analysis"
+        ],
+        "years_experience": 5,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-AI-12",
+        "title": "GenAI Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "missing_required": [
+        "NumPy"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 4/5 required (Python, Machine Learning, scikit-learn, Pandas); mandatory met; 5 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-AI-13",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-013",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "Deep Learning",
+          "Data Analysis"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-13",
+        "title": "AI/ML Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "missing_required": [
+        "NumPy"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (Python, Machine Learning, scikit-learn, Pandas); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-AI-14",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-014",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "Deep Learning",
+          "Data Analysis"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-14",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "missing_required": [
+        "NumPy"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (Python, Machine Learning, scikit-learn, Pandas); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-AI-15",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-015",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "Deep Learning",
+          "Data Analysis"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-15",
+        "title": "NLP Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "missing_required": [
+        "NumPy"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (Python, Machine Learning, scikit-learn, Pandas); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-AI-16",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-016",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "Deep Learning",
+          "Data Analysis"
+        ],
+        "years_experience": 6,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-AI-16",
+        "title": "GenAI Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "missing_required": [
+        "NumPy"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (Python, Machine Learning, scikit-learn, Pandas); mandatory met; 6 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-AI-17",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-017",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "Data Analysis",
+          "Statistics",
+          "Excel"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-17",
+        "title": "AI/ML Engineer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_required": [
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (Python, Machine Learning); mandatory met; 0 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-AI-18",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-018",
+        "skills": [
+          "Data Analysis",
+          "Statistics",
+          "Excel",
+          "Deep Learning",
+          "Natural Language Processing"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-18",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "missing_mandatory"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 2 yrs vs Junior band 0-2. missing both mandatory skills despite preferred-skill overlap."
+    },
+    {
+      "pair_id": "GS-AI-19",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-019",
+        "skills": [
+          "Python"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-19",
+        "title": "NLP Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python"
+      ],
+      "missing_required": [
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.2,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 1/5 required (Python); mandatory NOT met; 3 yrs vs Mid band 2-5. sparse profile: only 1 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-AI-20",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-020",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "Data Analysis",
+          "Statistics",
+          "Excel"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-AI-20",
+        "title": "GenAI Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_required": [
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (Python, Machine Learning); mandatory met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-AI-21",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-021",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "Data Analysis",
+          "Statistics",
+          "Excel"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-21",
+        "title": "AI/ML Engineer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_required": [
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 2/5 required (Python, Machine Learning); mandatory met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-AI-22",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-022",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "Data Analysis",
+          "Statistics",
+          "Excel"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-22",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_required": [
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (Python, Machine Learning); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-AI-23",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-023",
+        "skills": [
+          "Excel",
+          "Data Analysis",
+          "Communication"
+        ],
+        "years_experience": 5,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-23",
+        "title": "NLP Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 5 yrs vs Mid band 2-5. spreadsheet reporting, no modelling."
+    },
+    {
+      "pair_id": "GS-AI-24",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-024",
+        "skills": [
+          "React",
+          "HTML",
+          "CSS",
+          "Figma"
+        ],
+        "years_experience": 9,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-AI-24",
+        "title": "GenAI Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 9 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-AI-25",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-025",
+        "skills": [
+          "React",
+          "HTML",
+          "CSS",
+          "Figma"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-25",
+        "title": "AI/ML Engineer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-AI-26",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-026",
+        "skills": [
+          "React",
+          "HTML",
+          "CSS",
+          "Figma"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-26",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-AI-27",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-027",
+        "skills": [
+          "Machine Learning",
+          "Statistics"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-27",
+        "title": "NLP Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [
+        "Machine Learning"
+      ],
+      "missing_required": [
+        "Python",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.2,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 1/5 required (Machine Learning); mandatory NOT met; 3 yrs vs Mid band 2-5. theory only, missing mandatory Python implementation."
+    },
+    {
+      "pair_id": "GS-AI-28",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-028",
+        "skills": [
+          "React",
+          "HTML",
+          "CSS",
+          "Figma"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-AI-28",
+        "title": "GenAI Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-AI-29",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-029",
+        "skills": [
+          "React",
+          "HTML",
+          "CSS",
+          "Figma"
+        ],
+        "years_experience": 1,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-AI-29",
+        "title": "AI/ML Engineer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 1 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-AI-30",
+      "role_family": "AI/ML Engineer",
+      "candidate": {
+        "candidate_id": "CAND-030",
+        "skills": [
+          "TensorFlow",
+          "Deep Learning"
+        ],
+        "years_experience": 1,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-AI-30",
+        "title": "Machine Learning Engineer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "Machine Learning",
+          "scikit-learn",
+          "Pandas",
+          "NumPy"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "preferred_skills": [
+          "Deep Learning",
+          "Natural Language Processing",
+          "PyTorch"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 1 yrs vs Junior band 0-2. framework names without Python/data fundamentals."
+    },
+    {
+      "pair_id": "GS-BE-01",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-031",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs",
+          "Docker",
+          "Redis",
+          "Flask"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-01",
+        "title": "Backend Python Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (Python, FastAPI, SQL, PostgreSQL, REST APIs); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-BE-02",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-032",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs",
+          "Docker",
+          "Redis",
+          "Flask"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-02",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (Python, FastAPI, SQL, PostgreSQL, REST APIs); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-BE-03",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-033",
+        "skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-03",
+        "title": "FastAPI Developer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI"
+      ],
+      "missing_required": [
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SP: sparse profile capped at 2 (insufficient evidence for 3)",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (Python, FastAPI); mandatory met; 3 yrs vs Mid band 2-5. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-BE-04",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-034",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs",
+          "Docker",
+          "Redis",
+          "Flask"
+        ],
+        "years_experience": 7,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-BE-04",
+        "title": "Backend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 5/5 required (Python, FastAPI, SQL, PostgreSQL, REST APIs); mandatory met; 7 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-BE-05",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-035",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs",
+          "Docker",
+          "Redis",
+          "Flask"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-05",
+        "title": "Backend Python Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (Python, FastAPI, SQL, PostgreSQL, REST APIs); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-BE-06",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-036",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs",
+          "Docker",
+          "Redis",
+          "Flask"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-06",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (Python, FastAPI, SQL, PostgreSQL, REST APIs); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-BE-07",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-037",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs",
+          "Docker",
+          "Redis",
+          "Flask"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-07",
+        "title": "FastAPI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (Python, FastAPI, SQL, PostgreSQL, REST APIs); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-BE-08",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-038",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs",
+          "Docker",
+          "Redis",
+          "Flask"
+        ],
+        "years_experience": 5,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-BE-08",
+        "title": "Backend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (Python, FastAPI, SQL, PostgreSQL, REST APIs); mandatory met; 5 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-BE-09",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-039",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "JavaScript"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-09",
+        "title": "Backend Python Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "missing_required": [
+        "REST APIs"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (Python, FastAPI, SQL, PostgreSQL); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-BE-10",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-040",
+        "skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "years_experience": 1,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-10",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI"
+      ],
+      "missing_required": [
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (Python, FastAPI); mandatory met; 1 yrs vs Junior band 0-2. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-BE-11",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-041",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "JavaScript"
+        ],
+        "years_experience": 4,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-11",
+        "title": "FastAPI Developer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "missing_required": [
+        "REST APIs"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (Python, FastAPI, SQL, PostgreSQL); mandatory met; 4 yrs vs Mid band 2-5."
+    },
+    {
+      "pair_id": "GS-BE-12",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-042",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "JavaScript"
+        ],
+        "years_experience": 5,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-BE-12",
+        "title": "Backend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "missing_required": [
+        "REST APIs"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 4/5 required (Python, FastAPI, SQL, PostgreSQL); mandatory met; 5 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-BE-13",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-043",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "JavaScript"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-13",
+        "title": "Backend Python Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "missing_required": [
+        "REST APIs"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (Python, FastAPI, SQL, PostgreSQL); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-BE-14",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-044",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "JavaScript"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-14",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "missing_required": [
+        "REST APIs"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (Python, FastAPI, SQL, PostgreSQL); mandatory met; 2 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-BE-15",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-045",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "JavaScript"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-15",
+        "title": "FastAPI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "missing_required": [
+        "REST APIs"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (Python, FastAPI, SQL, PostgreSQL); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-BE-16",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-046",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "Docker",
+          "JavaScript"
+        ],
+        "years_experience": 8,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-BE-16",
+        "title": "Backend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL"
+      ],
+      "missing_required": [
+        "REST APIs"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (Python, FastAPI, SQL, PostgreSQL); mandatory met; 8 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-BE-17",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-047",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "JavaScript",
+          "Node.js",
+          "Java"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-17",
+        "title": "Backend Python Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "FastAPI"
+      ],
+      "missing_required": [
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (Python, FastAPI); mandatory met; 0 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-BE-18",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-048",
+        "skills": [
+          "JavaScript",
+          "Node.js",
+          "Java",
+          "Docker",
+          "Redis"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-18",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "missing_mandatory"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 2 yrs vs Junior band 0-2. missing both mandatory skills despite preferred-skill overlap."
+    },
+    {
+      "pair_id": "GS-BE-19",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-049",
+        "skills": [
+          "Python"
+        ],
+        "years_experience": 4,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-19",
+        "title": "FastAPI Developer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python"
+      ],
+      "missing_required": [
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.2,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 1/5 required (Python); mandatory NOT met; 4 yrs vs Mid band 2-5. sparse profile: only 1 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-BE-20",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-050",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "JavaScript",
+          "Node.js",
+          "Java"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-BE-20",
+        "title": "Backend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "FastAPI"
+      ],
+      "missing_required": [
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (Python, FastAPI); mandatory met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-BE-21",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-051",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "JavaScript",
+          "Node.js",
+          "Java"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-21",
+        "title": "Backend Python Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "FastAPI"
+      ],
+      "missing_required": [
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 2/5 required (Python, FastAPI); mandatory met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-BE-22",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-052",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "JavaScript",
+          "Node.js",
+          "Java"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-22",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python",
+        "FastAPI"
+      ],
+      "missing_required": [
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (Python, FastAPI); mandatory met; 2 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-BE-23",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-053",
+        "skills": [
+          "Python",
+          "Pandas",
+          "NumPy"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-23",
+        "title": "FastAPI Developer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python"
+      ],
+      "missing_required": [
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.2,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 1/5 required (Python); mandatory NOT met; 3 yrs vs Mid band 2-5. data scripting, no APIs/databases."
+    },
+    {
+      "pair_id": "GS-BE-24",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-054",
+        "skills": [
+          "Figma",
+          "Tableau",
+          "Excel",
+          "React"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-BE-24",
+        "title": "Backend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-BE-25",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-055",
+        "skills": [
+          "Figma",
+          "Tableau",
+          "Excel",
+          "React"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-25",
+        "title": "Backend Python Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-BE-26",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-056",
+        "skills": [
+          "Figma",
+          "Tableau",
+          "Excel",
+          "React"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-26",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-BE-27",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-057",
+        "skills": [
+          "PHP",
+          "Laravel",
+          "MySQL"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-27",
+        "title": "FastAPI Developer",
+        "seniority": "Mid",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 3 yrs vs Mid band 2-5. different backend stack."
+    },
+    {
+      "pair_id": "GS-BE-28",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-058",
+        "skills": [
+          "Figma",
+          "Tableau",
+          "Excel",
+          "React"
+        ],
+        "years_experience": 7,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-BE-28",
+        "title": "Backend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 7 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-BE-29",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-059",
+        "skills": [
+          "Figma",
+          "Tableau",
+          "Excel",
+          "React"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-BE-29",
+        "title": "Backend Python Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-BE-30",
+      "role_family": "Backend Python Developer",
+      "candidate": {
+        "candidate_id": "CAND-060",
+        "skills": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-BE-30",
+        "title": "Python API Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "mandatory_skills": [
+          "Python",
+          "FastAPI"
+        ],
+        "preferred_skills": [
+          "Docker",
+          "Redis",
+          "Django"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Junior band 0-2. frontend profile for backend role."
+    },
+    {
+      "pair_id": "GS-FE-01",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-061",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "REST APIs",
+          "Cypress"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-01",
+        "title": "Frontend React Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (JavaScript, TypeScript, React, HTML, CSS); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-FE-02",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-062",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "REST APIs",
+          "Cypress"
+        ],
+        "years_experience": 1,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-02",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (JavaScript, TypeScript, React, HTML, CSS); mandatory met; 1 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-FE-03",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-063",
+        "skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "years_experience": 4,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-03",
+        "title": "Frontend Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "missing_required": [
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SP: sparse profile capped at 2 (insufficient evidence for 3)",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (JavaScript, TypeScript); mandatory met; 4 yrs vs Mid band 2-5. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-FE-04",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-064",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "REST APIs",
+          "Cypress"
+        ],
+        "years_experience": 8,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-FE-04",
+        "title": "UI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 5/5 required (JavaScript, TypeScript, React, HTML, CSS); mandatory met; 8 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-FE-05",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-065",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "REST APIs",
+          "Cypress"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-05",
+        "title": "Frontend React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (JavaScript, TypeScript, React, HTML, CSS); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-FE-06",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-066",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "REST APIs",
+          "Cypress"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-06",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (JavaScript, TypeScript, React, HTML, CSS); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-FE-07",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-067",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "REST APIs",
+          "Cypress"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-07",
+        "title": "Frontend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (JavaScript, TypeScript, React, HTML, CSS); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-FE-08",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-068",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "REST APIs",
+          "Cypress"
+        ],
+        "years_experience": 7,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-FE-08",
+        "title": "UI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (JavaScript, TypeScript, React, HTML, CSS); mandatory met; 7 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-FE-09",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-069",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "Tailwind CSS",
+          "Python"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-09",
+        "title": "Frontend React Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML"
+      ],
+      "missing_required": [
+        "CSS"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (JavaScript, TypeScript, React, HTML); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-FE-10",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-070",
+        "skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-10",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "missing_required": [
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (JavaScript, TypeScript); mandatory met; 2 yrs vs Junior band 0-2. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-FE-11",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-071",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "Tailwind CSS",
+          "Python"
+        ],
+        "years_experience": 4,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-11",
+        "title": "Frontend Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML"
+      ],
+      "missing_required": [
+        "CSS"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (JavaScript, TypeScript, React, HTML); mandatory met; 4 yrs vs Mid band 2-5."
+    },
+    {
+      "pair_id": "GS-FE-12",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-072",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "Tailwind CSS",
+          "Python"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-FE-12",
+        "title": "UI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML"
+      ],
+      "missing_required": [
+        "CSS"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 4/5 required (JavaScript, TypeScript, React, HTML); mandatory met; 10 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-FE-13",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-073",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "Tailwind CSS",
+          "Python"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-13",
+        "title": "Frontend React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML"
+      ],
+      "missing_required": [
+        "CSS"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (JavaScript, TypeScript, React, HTML); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-FE-14",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-074",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "Tailwind CSS",
+          "Python"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-14",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML"
+      ],
+      "missing_required": [
+        "CSS"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (JavaScript, TypeScript, React, HTML); mandatory met; 2 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-FE-15",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-075",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "Tailwind CSS",
+          "Python"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-15",
+        "title": "Frontend Engineer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML"
+      ],
+      "missing_required": [
+        "CSS"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (JavaScript, TypeScript, React, HTML); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-FE-16",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-076",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "Tailwind CSS",
+          "Python"
+        ],
+        "years_experience": 9,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-FE-16",
+        "title": "UI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML"
+      ],
+      "missing_required": [
+        "CSS"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (JavaScript, TypeScript, React, HTML); mandatory met; 9 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-FE-17",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-077",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "PHP",
+          "Laravel"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-17",
+        "title": "Frontend React Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "missing_required": [
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (JavaScript, TypeScript); mandatory met; 0 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-FE-18",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-078",
+        "skills": [
+          "Python",
+          "PHP",
+          "Laravel",
+          "Tailwind CSS",
+          "REST APIs"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-18",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "missing_mandatory"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Junior band 0-2. missing both mandatory skills despite preferred-skill overlap."
+    },
+    {
+      "pair_id": "GS-FE-19",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-079",
+        "skills": [
+          "JavaScript"
+        ],
+        "years_experience": 5,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-19",
+        "title": "Frontend Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "JavaScript"
+      ],
+      "missing_required": [
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.2,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 1/5 required (JavaScript); mandatory NOT met; 5 yrs vs Mid band 2-5. sparse profile: only 1 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-FE-20",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-080",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "PHP",
+          "Laravel"
+        ],
+        "years_experience": 8,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-FE-20",
+        "title": "UI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "missing_required": [
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (JavaScript, TypeScript); mandatory met; 8 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-FE-21",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-081",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "PHP",
+          "Laravel"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-21",
+        "title": "Frontend React Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "missing_required": [
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 2/5 required (JavaScript, TypeScript); mandatory met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-FE-22",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-082",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "PHP",
+          "Laravel"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-22",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "missing_required": [
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (JavaScript, TypeScript); mandatory met; 2 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-FE-23",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-083",
+        "skills": [
+          "HTML",
+          "CSS",
+          "Figma"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-23",
+        "title": "Frontend Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "HTML",
+        "CSS"
+      ],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 2/5 required (HTML, CSS); mandatory NOT met; 3 yrs vs Mid band 2-5. static/design skills, no JavaScript/React."
+    },
+    {
+      "pair_id": "GS-FE-24",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-084",
+        "skills": [
+          "PyTorch",
+          "TensorFlow",
+          "Spark",
+          "Kafka"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-FE-24",
+        "title": "UI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-FE-25",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-085",
+        "skills": [
+          "PyTorch",
+          "TensorFlow",
+          "Spark",
+          "Kafka"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-25",
+        "title": "Frontend React Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-FE-26",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-086",
+        "skills": [
+          "PyTorch",
+          "TensorFlow",
+          "Spark",
+          "Kafka"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-26",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-FE-27",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-087",
+        "skills": [
+          "Vue.js",
+          "JavaScript",
+          "HTML"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-27",
+        "title": "Frontend Engineer",
+        "seniority": "Mid",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [
+        "JavaScript",
+        "HTML"
+      ],
+      "missing_required": [
+        "TypeScript",
+        "React",
+        "CSS"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 2/5 required (JavaScript, HTML); mandatory NOT met; 3 yrs vs Mid band 2-5. adjacent framework, missing mandatory React/TypeScript."
+    },
+    {
+      "pair_id": "GS-FE-28",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-088",
+        "skills": [
+          "PyTorch",
+          "TensorFlow",
+          "Spark",
+          "Kafka"
+        ],
+        "years_experience": 5,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-FE-28",
+        "title": "UI Developer",
+        "seniority": "Senior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 5 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-FE-29",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-089",
+        "skills": [
+          "PyTorch",
+          "TensorFlow",
+          "Spark",
+          "Kafka"
+        ],
+        "years_experience": 1,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-FE-29",
+        "title": "Frontend React Developer",
+        "seniority": "Intern",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 1 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-FE-30",
+      "role_family": "Frontend React Developer",
+      "candidate": {
+        "candidate_id": "CAND-090",
+        "skills": [
+          "Python",
+          "Django",
+          "SQL"
+        ],
+        "years_experience": 1,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-FE-30",
+        "title": "React Developer",
+        "seniority": "Junior",
+        "required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML",
+          "CSS"
+        ],
+        "mandatory_skills": [
+          "JavaScript",
+          "TypeScript"
+        ],
+        "preferred_skills": [
+          "Tailwind CSS",
+          "REST APIs",
+          "Testing"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 1 yrs vs Junior band 0-2. backend profile for frontend role."
+    },
+    {
+      "pair_id": "GS-DA-01",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-091",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis",
+          "Tableau",
+          "Power BI",
+          "NumPy"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-01",
+        "title": "Data Analyst",
+        "seniority": "Intern",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (SQL, Python, Pandas, Excel, Data Analysis); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-DA-02",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-092",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis",
+          "Tableau",
+          "Power BI",
+          "NumPy"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-02",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (SQL, Python, Pandas, Excel, Data Analysis); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-DA-03",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-093",
+        "skills": [
+          "SQL",
+          "Python"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-03",
+        "title": "Product Data Analyst",
+        "seniority": "Mid",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python"
+      ],
+      "missing_required": [
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SP: sparse profile capped at 2 (insufficient evidence for 3)",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (SQL, Python); mandatory met; 3 yrs vs Mid band 2-5. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-DA-04",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-094",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis",
+          "Tableau",
+          "Power BI",
+          "NumPy"
+        ],
+        "years_experience": 9,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-DA-04",
+        "title": "Reporting Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 5/5 required (SQL, Python, Pandas, Excel, Data Analysis); mandatory met; 9 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-DA-05",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-095",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis",
+          "Tableau",
+          "Power BI",
+          "NumPy"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-05",
+        "title": "Data Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (SQL, Python, Pandas, Excel, Data Analysis); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-DA-06",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-096",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis",
+          "Tableau",
+          "Power BI",
+          "NumPy"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-06",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (SQL, Python, Pandas, Excel, Data Analysis); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-DA-07",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-097",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis",
+          "Tableau",
+          "Power BI",
+          "NumPy"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-07",
+        "title": "Product Data Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 5/5 required (SQL, Python, Pandas, Excel, Data Analysis); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-DA-08",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-098",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis",
+          "Tableau",
+          "Power BI",
+          "NumPy"
+        ],
+        "years_experience": 8,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-DA-08",
+        "title": "Reporting Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 3,
+      "label_name": "excellent",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "missing_required": [],
+      "required_coverage": 1.0,
+      "boundary_rule": "R3: >=90% required, all mandatory, experience in band",
+      "slice_tags": [],
+      "rationale": "Coverage 5/5 required (SQL, Python, Pandas, Excel, Data Analysis); mandatory met; 8 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-DA-09",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-099",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Tableau",
+          "JavaScript"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-09",
+        "title": "Data Analyst",
+        "seniority": "Intern",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel"
+      ],
+      "missing_required": [
+        "Data Analysis"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (SQL, Python, Pandas, Excel); mandatory met; 0 yrs vs Intern band 0-1. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-DA-10",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-100",
+        "skills": [
+          "SQL",
+          "Python"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-10",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python"
+      ],
+      "missing_required": [
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 2/5 required (SQL, Python); mandatory met; 0 yrs vs Junior band 0-2. sparse profile: only 2 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-DA-11",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-101",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Tableau",
+          "JavaScript"
+        ],
+        "years_experience": 4,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-11",
+        "title": "Product Data Analyst",
+        "seniority": "Mid",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel"
+      ],
+      "missing_required": [
+        "Data Analysis"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (SQL, Python, Pandas, Excel); mandatory met; 4 yrs vs Mid band 2-5."
+    },
+    {
+      "pair_id": "GS-DA-12",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-102",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Tableau",
+          "JavaScript"
+        ],
+        "years_experience": 6,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-DA-12",
+        "title": "Reporting Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel"
+      ],
+      "missing_required": [
+        "Data Analysis"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "alias_variant"
+      ],
+      "rationale": "Coverage 4/5 required (SQL, Python, Pandas, Excel); mandatory met; 6 yrs vs Senior band 5-10. raw resume used aliases (JS/py/ML/sklearn); stored canonical."
+    },
+    {
+      "pair_id": "GS-DA-13",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-103",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Tableau",
+          "JavaScript"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-13",
+        "title": "Data Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel"
+      ],
+      "missing_required": [
+        "Data Analysis"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (SQL, Python, Pandas, Excel); mandatory met; 0 yrs vs Junior band 0-2. fresh graduate (0-1 yrs) judged on skills/projects, not years."
+    },
+    {
+      "pair_id": "GS-DA-14",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-104",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Tableau",
+          "JavaScript"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-14",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel"
+      ],
+      "missing_required": [
+        "Data Analysis"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (SQL, Python, Pandas, Excel); mandatory met; 2 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-DA-15",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-105",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Tableau",
+          "JavaScript"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-15",
+        "title": "Product Data Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel"
+      ],
+      "missing_required": [
+        "Data Analysis"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "SG: skill match cannot override seniority gap -> capped at 1",
+      "slice_tags": [
+        "seniority_guardrail",
+        "fresh_graduate"
+      ],
+      "rationale": "Coverage 4/5 required (SQL, Python, Pandas, Excel); mandatory met; 0 yrs vs Senior band 2-5. fresh graduate vs Senior role."
+    },
+    {
+      "pair_id": "GS-DA-16",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-106",
+        "skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Tableau",
+          "JavaScript"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-DA-16",
+        "title": "Reporting Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 2,
+      "label_name": "good",
+      "matched_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel"
+      ],
+      "missing_required": [
+        "Data Analysis"
+      ],
+      "required_coverage": 0.8,
+      "boundary_rule": "R2: 60-89% required incl. mandatory, experience close to band",
+      "slice_tags": [],
+      "rationale": "Coverage 4/5 required (SQL, Python, Pandas, Excel); mandatory met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-DA-17",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-107",
+        "skills": [
+          "SQL",
+          "Python",
+          "JavaScript",
+          "React",
+          "MongoDB"
+        ],
+        "years_experience": 1,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-17",
+        "title": "Data Analyst",
+        "seniority": "Intern",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "SQL",
+        "Python"
+      ],
+      "missing_required": [
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (SQL, Python); mandatory met; 1 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-DA-18",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-108",
+        "skills": [
+          "JavaScript",
+          "React",
+          "MongoDB",
+          "Tableau",
+          "Power BI"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-18",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "missing_mandatory"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 2 yrs vs Junior band 0-2. missing both mandatory skills despite preferred-skill overlap."
+    },
+    {
+      "pair_id": "GS-DA-19",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-109",
+        "skills": [
+          "SQL"
+        ],
+        "years_experience": 5,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-19",
+        "title": "Product Data Analyst",
+        "seniority": "Mid",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "SQL"
+      ],
+      "missing_required": [
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.2,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [
+        "sparse_profile"
+      ],
+      "rationale": "Coverage 1/5 required (SQL); mandatory NOT met; 5 yrs vs Mid band 2-5. sparse profile: only 1 skill(s) listed."
+    },
+    {
+      "pair_id": "GS-DA-20",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-110",
+        "skills": [
+          "SQL",
+          "Python",
+          "JavaScript",
+          "React",
+          "MongoDB"
+        ],
+        "years_experience": 7,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-DA-20",
+        "title": "Reporting Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "SQL",
+        "Python"
+      ],
+      "missing_required": [
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (SQL, Python); mandatory met; 7 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-DA-21",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-111",
+        "skills": [
+          "SQL",
+          "Python",
+          "JavaScript",
+          "React",
+          "MongoDB"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-21",
+        "title": "Data Analyst",
+        "seniority": "Intern",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "SQL",
+        "Python"
+      ],
+      "missing_required": [
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 2/5 required (SQL, Python); mandatory met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-DA-22",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-112",
+        "skills": [
+          "SQL",
+          "Python",
+          "JavaScript",
+          "React",
+          "MongoDB"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-22",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "SQL",
+        "Python"
+      ],
+      "missing_required": [
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.4,
+      "boundary_rule": "R1: 30-59% required or missing a mandatory skill",
+      "slice_tags": [],
+      "rationale": "Coverage 2/5 required (SQL, Python); mandatory met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-DA-23",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-113",
+        "skills": [
+          "Machine Learning",
+          "PyTorch",
+          "Python"
+        ],
+        "years_experience": 5,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-23",
+        "title": "Product Data Analyst",
+        "seniority": "Mid",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 1,
+      "label_name": "weak",
+      "matched_required": [
+        "Python"
+      ],
+      "missing_required": [
+        "SQL",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.2,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 1/5 required (Python); mandatory NOT met; 5 yrs vs Mid band 2-5. ML research profile, no BI/SQL analysis."
+    },
+    {
+      "pair_id": "GS-DA-24",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-114",
+        "skills": [
+          "C++",
+          "Rust",
+          "Kubernetes",
+          "Figma"
+        ],
+        "years_experience": 5,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-DA-24",
+        "title": "Reporting Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 5 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-DA-25",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-115",
+        "skills": [
+          "C++",
+          "Rust",
+          "Kubernetes",
+          "Figma"
+        ],
+        "years_experience": 9,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-25",
+        "title": "Data Analyst",
+        "seniority": "Intern",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "SG: overqualification for Intern role -> capped at 2",
+      "slice_tags": [
+        "seniority_guardrail"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 9 yrs vs Intern band 0-1. 9 yrs experience applying to Intern role."
+    },
+    {
+      "pair_id": "GS-DA-26",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-116",
+        "skills": [
+          "C++",
+          "Rust",
+          "Kubernetes",
+          "Figma"
+        ],
+        "years_experience": 0,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-26",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Junior band 0-2."
+    },
+    {
+      "pair_id": "GS-DA-27",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-117",
+        "skills": [
+          "JavaScript",
+          "React",
+          "HTML"
+        ],
+        "years_experience": 3,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-27",
+        "title": "Product Data Analyst",
+        "seniority": "Mid",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 2
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 3 yrs vs Mid band 2-5. frontend profile, keyword 'data' only."
+    },
+    {
+      "pair_id": "GS-DA-28",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-118",
+        "skills": [
+          "C++",
+          "Rust",
+          "Kubernetes",
+          "Figma"
+        ],
+        "years_experience": 10,
+        "education": "PhD"
+      },
+      "job": {
+        "job_id": "JOB-DA-28",
+        "title": "Reporting Analyst",
+        "seniority": "Senior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 5
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 10 yrs vs Senior band 5-10."
+    },
+    {
+      "pair_id": "GS-DA-29",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-119",
+        "skills": [
+          "C++",
+          "Rust",
+          "Kubernetes",
+          "Figma"
+        ],
+        "years_experience": 0,
+        "education": "BS"
+      },
+      "job": {
+        "job_id": "JOB-DA-29",
+        "title": "Data Analyst",
+        "seniority": "Intern",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "R0: <30% required, wrong role family",
+      "slice_tags": [],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 0 yrs vs Intern band 0-1."
+    },
+    {
+      "pair_id": "GS-DA-30",
+      "role_family": "Data Analyst",
+      "candidate": {
+        "candidate_id": "CAND-120",
+        "skills": [
+          "Statistics",
+          "R"
+        ],
+        "years_experience": 2,
+        "education": "MS"
+      },
+      "job": {
+        "job_id": "JOB-DA-30",
+        "title": "BI Analyst",
+        "seniority": "Junior",
+        "required_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Data Analysis"
+        ],
+        "mandatory_skills": [
+          "SQL",
+          "Python"
+        ],
+        "preferred_skills": [
+          "Tableau",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "min_years_experience": 0
+      },
+      "label": 0,
+      "label_name": "irrelevant",
+      "matched_required": [],
+      "missing_required": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis"
+      ],
+      "required_coverage": 0.0,
+      "boundary_rule": "HN: superficial keyword overlap, substance mismatch -> capped at 1",
+      "slice_tags": [
+        "hard_negative"
+      ],
+      "rationale": "Coverage 0/5 required (none); mandatory NOT met; 2 yrs vs Junior band 0-2. academic stats without SQL/business analysis tools."
+    }
+  ]
+}

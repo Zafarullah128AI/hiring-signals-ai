@@ -185,3 +185,16 @@ Cleaned output: `data/processed/candidates_clean.json` (30 candidates,
 canonical skills). Regenerate with `python src/normalize.py`.
 Tests: `python tests/test_normalize.py` (28 tests) or
 `python -m pytest tests/test_normalize.py`.
+
+## Module 2 Task 3 — Golden Evaluation Set
+
+`data/eval/golden_set.json` (`golden-v1.0.0`): **120 synthetic candidate–job
+pairs**, 4 role families × 30 (AI/ML, Backend Python, Frontend React, Data
+Analyst), graded labels 0–3 (24 excellent / 32 good / 36 weak / 28
+irrelevant). Slices: 12 hard negatives (Java≠JavaScript keyword traps),
+12 sparse profiles, 24 fresh graduates, 16 seniority guardrails, 8 alias
+variants. Full labelling rubric with boundary rules and caps, ≥85%
+second-pass agreement target, NDCG@5/10 + Precision@K + PR-AUC metrics, and
+SHA-256 governance / anti-leakage rules: `docs/golden_evaluation_set.md`.
+Regenerate deterministically (seed 42): `python src/generate_golden_set.py`.
+Tests: `python tests/test_golden_set.py` (14 tests).
