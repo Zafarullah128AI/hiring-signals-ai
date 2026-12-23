@@ -225,3 +225,14 @@ the live Vercel app serves both endpoints. Run: `uvicorn src.api:app
 --reload`, Swagger UI at `/docs`. Curl examples, limits table and error
 format: `docs/fastapi_match_api.md`. Tests: `python tests/test_api.py`
 (21 TestClient tests: valid/invalid/oversized, load-once, determinism).
+
+## Safe AI career tips (Module 4)
+
+`POST /api/v1/career-tips` returns bounded (max 5 × 280 chars),
+job-relevant tips from a skill gap. Input is screened for prompt
+injection and PII before any model call, candidate text is delimited
+as untrusted data, model output is validated (sensitive-attribute,
+fabricated-credential and URL tips are dropped), and any LLM failure
+falls back to deterministic template tips. Sensitive attributes are
+rejected by the schema itself (`extra="forbid"` → 422). Full design,
+tests and residual risks: `docs/safe_career_tips.md`.

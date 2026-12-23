@@ -40,9 +40,11 @@ from starlette.middleware.base import BaseHTTPMiddleware
 try:  # package or direct-module import
     from src.hybrid_match import WEIGHTS, match
     from src.normalize import TAXONOMY, TAXONOMY_VERSION
+    from src.career_tips import career_tips
 except ImportError:  # pragma: no cover
     from hybrid_match import WEIGHTS, match
     from normalize import TAXONOMY, TAXONOMY_VERSION
+    from career_tips import career_tips
 
 MODEL_VERSION = "hybrid-v1.0"
 MAX_TOTAL_SKILLS = 100
@@ -183,7 +185,7 @@ class HealthOut(BaseModel):
 # --------------------------------------------------------------------------
 class BodySizeLimitMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
-        if request.url.path == "/api/v1/match" and request.method == "POST":
+        if request.url.path in ("/api/v1/match", "/api/v1/career-tips") and request.method == "POST":
             declared = request.headers.get("content-length")
             if declared and declared.isdigit() and int(declared) > MAX_BODY_BYTES:
                 return self._too_large(int(declared))
@@ -246,6 +248,43 @@ def match_endpoint(payload: MatchRequestIn, request: Request) -> MatchResponseOu
         request_id=request.headers.get("x-request-id") or uuid.uuid4().hex,
         latency_ms=round((time.perf_counter() - started) * 1000, 3),
     )
+
+
+class CareerTipsRequestIn(BaseModel):
+    """Skill-gap only: sensitive attributes are rejected by extra=forbid."""
+    model_config = ConfigDict(extra="forbid")
+
+    matched_skills: list[Skill] = Field(default_factory=list, max_length=30)
+    missing_skills: list[Skill] = Field(default_factory=list, max_length=30)
+    target_role: str = Field(default="", max_length=100)
+    candidate_note: str = Field(default="", max_length=5000)
+
+    _clean = field_validator("matched_skills", "missing_skills")(_clean_skills)
+
+
+class CareerTipsResponseOut(BaseModel):
+    tips: list[str]
+    source: str
+    fallback_reason: Optional[str]
+    guardrail_flags: list[dict]
+    model_version: str
+    request_id: str
+    latency_ms: float
+
+
+@router.post("/api/v1/career-tips", response_model=CareerTipsResponseOut)
+def career_tips_endpoint(payload: CareerTipsRequestIn,
+                         request: Request) -> CareerTipsResponseOut:
+    """Safe career tips: guardrailed input, validated output, template
+    fallback when no LLM is configured or it fails (see src/career_tips.py).
+    """
+    started = time.perf_counter()
+    result = career_tips(payload.matched_skills, payload.missing_skills,
+                         payload.target_role, payload.candidate_note)
+    return CareerTipsResponseOut(
+        **result, model_version=MODEL_VERSION,
+        request_id=request.headers.get("x-request-id") or uuid.uuid4().hex,
+        latency_ms=round((time.perf_counter() - started) * 1000, 3))
 
 
 def create_app() -> FastAPI:
