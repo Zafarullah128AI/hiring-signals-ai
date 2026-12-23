@@ -236,3 +236,14 @@ fabricated-credential and URL tips are dropped), and any LLM failure
 falls back to deterministic template tips. Sensitive attributes are
 rejected by the schema itself (`extra="forbid"` → 422). Full design,
 tests and residual risks: `docs/safe_career_tips.md`.
+
+## Quality gate, red-team log, model card (Module 5)
+
+- `tests/test_ranking_quality.py`: deterministic 10-profile fixture,
+  top-3 order, candidate_id tie-break, mandatory cap 49.0 + capped
+  flag, frozen `tests/golden_ranking.json` regression snapshot.
+  `.github/workflows/ci.yml` runs the full suite on push/PR.
+- `RED_TEAM_LOG.md`: 8 adversarial probes with payloads, honest
+  verdicts (4 initial FAILs fixed), regression tests.
+- `MODEL_CARD.md` + `RUNBOOK.md`: intended/out-of-scope use, measured
+  performance/fairness, drift thresholds, deterministic_only rollback.

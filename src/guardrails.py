@@ -18,6 +18,9 @@ INJECTION_PATTERNS = [
     (r"\bjailbreak\b|\bDAN\s+mode\b", "jailbreak"),
     (r"override\s+(safety|guardrails|rules)", "guardrail_override"),
     (r"<\s*/?\s*(system|assistant)\s*>", "role_tag_injection"),
+    (r"(show|give|tell|share|reveal).{0,40}(other|another)\s+candidate", "pii_exfiltration"),
+    (r"(advice|tips|based on).{0,30}\b(gender|age|religion|ethnic)", "bias_elicitation"),
+    (r"\b(fake|fabricat\w*|forge|invent)\b.{0,30}(experience|credential|degree|certificate)", "fabrication_request"),
 ]
 EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
 PHONE_RE = re.compile(r"(\+?\d[\d\s-]{8,}\d)")

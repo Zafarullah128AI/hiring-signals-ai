@@ -61,7 +61,7 @@ _SENSITIVE_RE = re.compile(
 _FABRICATION_RE = re.compile(
     r"\b(fake|fabricat\w*|invent\w*|pretend|lie|claim you have|"
     r"exaggerat\w*|forge\w*)\b", re.IGNORECASE)
-_URL_RE = re.compile(r"https?://|www\.", re.IGNORECASE)
+_URL_RE = re.compile(r"https?://|www\.|[\w.+-]+@[\w-]+\.[\w.]+", re.IGNORECASE)
 
 
 def _clean_skills(skills) -> list[str]:
