@@ -1,5 +1,10 @@
 # hiring-signals-ai
 
+**Live demo:** https://hiring-signals-ai.vercel.app ·
+**v1.0.0 release notes:** [RELEASE_NOTES_v1.0.0.md](RELEASE_NOTES_v1.0.0.md) ·
+**Final report:** [FINAL_REPORT.md](FINAL_REPORT.md) ·
+**Model card:** [MODEL_CARD.md](MODEL_CARD.md)
+
 A small Python ML project for exploring candidate–job matching signals:
 given fictional candidate profiles and job listings, later weeks build a
 matching pipeline (skill overlap, ranking, and evaluation) on top of this
