@@ -6,7 +6,7 @@ Repository: https://github.com/Zafarullah128AI/hiring-signals-ai
 
 ## 1. Structure & Completeness
 
-### Problem and product
+### 1. Executive Summary & Problem Statement
 
 Recruiters drown in resumes, and keyword filters miss good candidates
 whose wording differs from the job description, while opaque AI
@@ -16,7 +16,7 @@ explains every score signal by signal, flags fairness problems, and
 keeps a human in charge of the decision. It is decision support, never
 an automated rejection machine.
 
-### What was built, week by week
+### Build summary, week by week
 
 Week 1 produced a deterministic synthetic dataset (seed 42; 30 fictional
 candidates, 10 jobs) and a matching-pipeline RFC with latency, recall,
@@ -40,7 +40,7 @@ the browser.
 
 ## 2. Technical Depth & Metrics Evidence
 
-### Architecture and key design decisions
+### 2. System Architecture & Data Pipeline
 
 The scorer is deterministic and hybrid: 0.50 keyword skill coverage,
 0.30 TF-IDF semantic similarity, and 0.20 seniority fit. Mandatory
@@ -63,7 +63,7 @@ confined to career tips behind input guardrails, delimited untrusted
 data, output validation, and a template fallback, so the ranking stays
 reproducible and testable.
 
-### Measured results
+### 3. Evaluation & Benchmark Results
 
 | Metric | Hybrid v1.0 | Keyword baseline |
 |---|---|---|
@@ -71,6 +71,7 @@ reproducible and testable.
 | NDCG@10 | 1.000 | 0.970 |
 | Precision@5 | 1.000 | 1.000 |
 | Precision@10 | 1.000 | 0.900 |
+| MRR (first relevant, macro by family) | 1.000 | 1.000 |
 | Automated tests | 127 passed, CI on push/PR | — |
 | Match latency (local, 200 req) | p50 4.31 ms, p95 5.21 ms | — |
 | Career-tips latency | p50 4.11 ms, p95 5.02 ms | — |
@@ -88,7 +89,7 @@ frozen golden snapshot turns any ranking drift into a failing CI build.
 
 ## 3. Responsible AI & Honest Limitations
 
-### Fairness, safety, and operations
+### 4. Responsible AI, Red-Teaming & Guardrails
 
 The fairness lab computes group selection rates and the adverse-impact
 ratio against the four-fifths (0.80) reference; the worked sample
@@ -104,13 +105,13 @@ card states intended and out-of-scope uses, and the runbook gives a
 (unknown-skill rate above 15%, PSI above 0.20, p95 latency above
 200 ms), and incident steps.
 
-### Honest limitations and next steps
+### 5. Limitations, Trade-Offs & Future Work
 
 All data is synthetic, so NDCG 1.000 proves the ranker implements my
 labelling rubric — not real-world accuracy. The fairness pool (n=30)
 demonstrates method, not a powered audit. Sparse fresh-graduate
 resumes, niche skills outside the taxonomy, unseen aliases, and
-non-standard careers remain weak slices, and TF-IDF is honestly sparse
+non-standard careers remain weak slices; non-English resumes and scanned PDFs are not supported yet (text ingestion only), and TF-IDF is honestly sparse
 semantics, not neural embeddings. Next steps are adjudicated real
 resume–job pairs, a powered fairness audit before any real use,
 embedding-based retrieval behind the same explainability contract, and

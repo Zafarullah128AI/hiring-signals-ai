@@ -29,7 +29,7 @@ the golden-set hard negatives rank correctly. I learned that in hiring
 systems, a one-letter parsing bug is not cosmetic — it silently changes
 who gets shortlisted.
 
-### Story 2 — Red-teaming my own guardrails, and failing first
+### Story 2 — Key design trade-off: caps and weights over a trained model (and red-teaming the guardrails)
 
 **Situation.** In Week 5 I red-teamed the career-tips endpoint and the
 matcher with adversarial probes: keyword stuffing, indirect injection
@@ -47,12 +47,14 @@ FAIL verdicts in `RED_TEAM_LOG.md`, added guardrail patterns in
 and converted every probe into a regression test. Oversized payloads
 and sensitive fields already returned HTTP 422.
 
+**Trade-off defended.** I chose 0.50/0.30/0.20 weights with hard mandatory caps (29/49) over training a model on synthetic data or letting an LLM score: caps make must-have skills gates, weights stay auditable, and the breakdown sums to the score. The cost is hand-tuned weights that need re-validation on real pairs.
+
 **Result.** All probes now pass, the full suite is 127 tests green in
 CI, and the log honestly shows FAIL → FIXED. The lesson: a guardrail
 you have not attacked is a hypothesis. Testing my own system like an
 adversary found in one afternoon what weeks of building had missed.
 
-### Story 3 — Perfect metrics that I refused to oversell
+### Story 3 — Responsible AI & scaling: perfect metrics I refused to oversell, and the 0.72 alert plan
 
 **Situation.** My hybrid matcher scored NDCG@5/@10 1.000 and
 Precision@5/@10 1.000 on the 120-pair golden set, beating the keyword
@@ -70,6 +72,8 @@ fairness pool (n=30, impact ratio 0.3333 on the worked sample) is
 labelled a method demonstration, not a powered audit; and known weak
 slices — sparse fresh-graduate resumes, niche skills, unseen aliases —
 are documented with drift thresholds and a rollback runbook.
+
+**Scaling plan.** If a real cohort triggered a fairness ratio of 0.72 (below the 0.80 four-fifths threshold), I would pause automated shortlisting for that job, keep human review, audit selection rates by group and slice, check taxonomy/proxy leakage, and only re-enable after a powered re-audit. For 10x traffic, deterministic scoring (p95 5.21 ms) scales horizontally behind FastAPI; the LLM tips path gets caching, rate limits, and template fallback first.
 
 **Result.** The project ships with metrics a reviewer can reproduce
 (`python src/hybrid_match.py`, 127 tests, latency p50 4.31 ms / p95
